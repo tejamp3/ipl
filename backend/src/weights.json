@@ -1,0 +1,22 @@
+{
+  "comment": "Editable weights for the win-prediction simulation. All weights are relative; see simulateWinner.js for how each is used.",
+  "baseWeight": 0.55,
+  "starPowerWeight": 0.25,
+  "depthWeight": 0.2,
+  "balanceWeight": 0.3,
+  "roleWeights": {
+    "Batter": 1.0,
+    "Bowler": 1.0,
+    "All-rounder": 1.08,
+    "Wicketkeeper": 0.95
+  },
+  "idealCounts": {
+    "Batter": 7,
+    "Bowler": 8,
+    "All-rounder": 6,
+    "Wicketkeeper": 3
+  },
+  "minPlayersForFullStrength": 18,
+  "randomness": 0.08,
+  "tossFactor": 3
+}

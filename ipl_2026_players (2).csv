@@ -1,0 +1,270 @@
+name,team,role,nationality,base_price_cr,rating
+Virat Kohli,RCB,Batter,India,15,95
+Rajat Patidar,RCB,Batter,India,7,80
+Phil Salt,RCB,Wicketkeeper,England,8,84
+Devdutt Padikkal,RCB,Batter,India,4,74
+Tim David,RCB,Batter,Australia,7,82
+Krunal Pandya,RCB,All-rounder,India,5.75,78
+Josh Hazlewood,RCB,Bowler,Australia,7.75,85
+Bhuvneshwar Kumar,RCB,Bowler,India,4.5,80
+Yash Dayal,RCB,Bowler,India,5,76
+Suyash Sharma,RCB,Bowler,India,2.6,77
+Jacob Bethell,RCB,All-rounder,England,2.6,75
+Romario Shepherd,RCB,All-rounder,West Indies,3,74
+Jitesh Sharma,RCB,Wicketkeeper,India,3.4,75
+Venkatesh Iyer,RCB,All-rounder,India,7,80
+Jacob Duffy,RCB,Bowler,New Zealand,2,73
+MS Dhoni,CSK,Wicketkeeper,India,4,88
+Ruturaj Gaikwad,CSK,Batter,India,18,86
+Sanju Samson,CSK,Wicketkeeper,India,18,85
+Shivam Dube,CSK,All-rounder,India,12,79
+Dewald Brevis,CSK,Batter,South Africa,4,78
+Ayush Mhatre,CSK,Batter,India,3.4,76
+Noor Ahmad,CSK,Bowler,Afghanistan,10,83
+Khaleel Ahmed,CSK,Bowler,India,5.25,78
+Jamie Overton,CSK,All-rounder,England,1.5,75
+Anshul Kamboj,CSK,Bowler,India,2.4,74
+Matt Henry,CSK,Bowler,New Zealand,2,79
+Matthew Short,CSK,All-rounder,Australia,1.5,76
+Sarfaraz Khan,CSK,Batter,India,0.75,77
+Rahul Chahar,CSK,Bowler,India,5.2,76
+Urvil Patel,CSK,Wicketkeeper,India,0.4,70
+Rohit Sharma,MI,Batter,India,16,90
+Hardik Pandya,MI,All-rounder,India,16,90
+Suryakumar Yadav,MI,Batter,India,16,92
+Jasprit Bumrah,MI,Bowler,India,18,97
+Tilak Varma,MI,Batter,India,8,83
+Trent Boult,MI,Bowler,New Zealand,12.5,86
+Deepak Chahar,MI,Bowler,India,9.25,79
+Will Jacks,MI,All-rounder,England,5.25,79
+Mitchell Santner,MI,All-rounder,New Zealand,2,78
+Ryan Rickelton,MI,Wicketkeeper,South Africa,2,77
+Quinton de Kock,MI,Wicketkeeper,South Africa,1,84
+Naman Dhir,MI,All-rounder,India,3.6,76
+Corbin Bosch,MI,All-rounder,South Africa,2,75
+Sunil Narine,KKR,All-rounder,West Indies,12,86
+Rinku Singh,KKR,Batter,India,13,84
+Varun Chakaravarthy,KKR,Bowler,India,12,85
+Harshit Rana,KKR,Bowler,India,4,80
+Ajinkya Rahane,KKR,Batter,India,1.5,76
+Rovman Powell,KKR,Batter,West Indies,2.4,77
+Cameron Green,KKR,All-rounder,Australia,25.2,90
+Matheesha Pathirana,KKR,Bowler,Sri Lanka,18,88
+Mustafizur Rahman,KKR,Bowler,Bangladesh,9.2,83
+Rachin Ravindra,KKR,All-rounder,New Zealand,2,80
+Finn Allen,KKR,Batter,New Zealand,2,76
+Akash Deep,KKR,Bowler,India,1,78
+Manish Pandey,KKR,Batter,India,0.75,72
+Rishabh Pant,LSG,Wicketkeeper,India,27,91
+Nicholas Pooran,LSG,Wicketkeeper,West Indies,21,86
+Mitchell Marsh,LSG,All-rounder,Australia,3.4,81
+Aiden Markram,LSG,Batter,South Africa,2.6,80
+Mayank Yadav,LSG,Bowler,India,11,84
+Mohammed Shami,LSG,Bowler,India,10,86
+Avesh Khan,LSG,Bowler,India,9.75,78
+Abdul Samad,LSG,Batter,India,4.9,74
+Ayush Badoni,LSG,Batter,India,4,75
+Digvesh Rathi,LSG,Bowler,India,2,74
+Josh Inglis,LSG,Wicketkeeper,Australia,8.6,81
+Shahbaz Ahmed,LSG,All-rounder,India,2.4,73
+Anrich Nortje,LSG,Bowler,South Africa,2,82
+Wanindu Hasaranga,LSG,Bowler,Sri Lanka,2,82
+Axar Patel,DC,All-rounder,India,16.5,84
+KL Rahul,DC,Wicketkeeper,India,14,88
+Tristan Stubbs,DC,Batter,South Africa,10,82
+Mitchell Starc,DC,Bowler,Australia,11.75,87
+Kuldeep Yadav,DC,Bowler,India,13.25,85
+Abishek Porel,DC,Wicketkeeper,India,4,76
+Nitish Rana,DC,Batter,India,4,76
+T Natarajan,DC,Bowler,India,4,77
+David Miller,DC,Batter,South Africa,2,80
+Ben Duckett,DC,Batter,England,2,79
+Pathum Nissanka,DC,Batter,Sri Lanka,4,78
+Lungi Ngidi,DC,Bowler,South Africa,2,77
+Prithvi Shaw,DC,Batter,India,0.75,73
+Kyle Jamieson,DC,Bowler,New Zealand,2,77
+Pat Cummins,SRH,Bowler,Australia,18,89
+Travis Head,SRH,Batter,Australia,14,87
+Abhishek Sharma,SRH,Batter,India,14,86
+Heinrich Klaasen,SRH,Wicketkeeper,South Africa,23,86
+Nitish Kumar Reddy,SRH,All-rounder,India,6,80
+Ishan Kishan,SRH,Wicketkeeper,India,5.25,78
+Harshal Patel,SRH,Bowler,India,5.75,79
+Brydon Carse,SRH,Bowler,England,2.6,79
+Harsh Dubey,SRH,All-rounder,India,3.2,77
+Kamindu Mendis,SRH,All-rounder,Sri Lanka,0.75,76
+Liam Livingstone,SRH,All-rounder,England,13,82
+Jack Edwards,SRH,All-rounder,Australia,3,72
+Shivam Mavi,SRH,Bowler,India,0.75,73
+Shubman Gill,GT,Batter,India,18,90
+Sai Sudharsan,GT,Batter,India,8.5,84
+Jos Buttler,GT,Wicketkeeper,England,15.75,88
+Rashid Khan,GT,Bowler,Afghanistan,18,92
+Kagiso Rabada,GT,Bowler,South Africa,10.75,86
+Mohammed Siraj,GT,Bowler,India,12.25,84
+Washington Sundar,GT,All-rounder,India,8.75,80
+Rahul Tewatia,GT,All-rounder,India,4,74
+Shahrukh Khan,GT,Batter,India,4,75
+Prasidh Krishna,GT,Bowler,India,5.5,78
+Glenn Phillips,GT,All-rounder,New Zealand,2,79
+Jason Holder,GT,All-rounder,West Indies,7,79
+Tom Banton,GT,Batter,England,2,76
+Ishant Sharma,GT,Bowler,India,0.5,70
+Shreyas Iyer,PBKS,Batter,India,26.75,87
+Marcus Stoinis,PBKS,All-rounder,Australia,11,80
+Shashank Singh,PBKS,All-rounder,India,5.5,76
+Marco Jansen,PBKS,All-rounder,South Africa,7.4,80
+Arshdeep Singh,PBKS,Bowler,India,18,85
+Yuzvendra Chahal,PBKS,Bowler,India,18,86
+Prabhsimran Singh,PBKS,Wicketkeeper,India,4,77
+Priyansh Arya,PBKS,Batter,India,3.8,74
+Nehal Wadhera,PBKS,Batter,India,4.2,75
+Lockie Ferguson,PBKS,Bowler,New Zealand,2,78
+Xavier Bartlett,PBKS,Bowler,Australia,2,74
+Cooper Connolly,PBKS,All-rounder,Australia,3,75
+Ben Dwarshuis,PBKS,Bowler,Australia,4.4,74
+Ravindra Jadeja,RR,All-rounder,India,18,88
+Yashasvi Jaiswal,RR,Batter,India,18,88
+Sam Curran,RR,All-rounder,England,18,80
+Riyan Parag,RR,Batter,India,14,79
+Dhruv Jurel,RR,Wicketkeeper,India,14,80
+Jofra Archer,RR,Bowler,England,12.5,86
+Vaibhav Suryavanshi,RR,Batter,India,1.1,75
+Shimron Hetmyer,RR,Batter,West Indies,2,78
+Sandeep Sharma,RR,Bowler,India,4.6,76
+Ravi Bishnoi,RR,Bowler,India,7.2,81
+Adam Milne,RR,Bowler,New Zealand,2.4,76
+Kuldeep Sen,RR,Bowler,India,0.75,73
+Steve Smith,Unattached,Batter,Australia,2,84
+Devon Conway,Unattached,Wicketkeeper,New Zealand,2,79
+Mayank Agarwal,Unattached,Batter,India,0.75,72
+Kane Williamson,Unattached,Batter,New Zealand,2,80
+David Warner,Unattached,Batter,Australia,2,81
+Jonny Bairstow,Unattached,Wicketkeeper,England,1.5,78
+Piyush Chawla,Unattached,Bowler,India,0.5,71
+Shardul Thakur,MI,Bowler,India,4,78
+Faf du Plessis,Unattached,Batter,South Africa,2,79
+Jake Fraser-McGurk,Unattached,Batter,Australia,3,78
+Mohit Sharma,Unattached,Bowler,India,2,74
+Andre Russell,Unattached,All-rounder,West Indies,3,83
+Moeen Ali,Unattached,All-rounder,England,2,76
+Spencer Johnson,Unattached,Bowler,Australia,2,77
+Rahmanullah Gurbaz,Unattached,Wicketkeeper,Afghanistan,2,76
+Chetan Sakariya,Unattached,Bowler,India,0.5,70
+Wiaan Mulder,Unattached,All-rounder,South Africa,1.5,76
+Abhinav Manohar,Unattached,Batter,India,0.4,70
+Adam Zampa,Unattached,Bowler,Australia,2,79
+Rahul Tripathi,KKR,Batter,India,0.75,74
+Sherfane Rutherford,MI,All-rounder,West Indies,2,76
+Mahipal Lomror,Unattached,All-rounder,India,1.5,72
+Karim Janat,Unattached,All-rounder,Afghanistan,0.5,70
+Dasun Shanaka,Unattached,All-rounder,Sri Lanka,0.75,72
+Gerald Coetzee,Unattached,Bowler,South Africa,2,78
+Kulwant Khejroliya,Unattached,Bowler,India,0.4,68
+Aryan Juyal,Unattached,Wicketkeeper,India,0.3,68
+Yuvraj Chaudhary,Unattached,Batter,India,0.3,66
+Rajvardhan Hangargekar,Unattached,All-rounder,India,0.5,70
+Shamar Joseph,Unattached,Bowler,West Indies,2,79
+Karun Nair,DC,Batter,India,0.5,74
+Sameer Rizvi,DC,Batter,India,0.65,72
+Ashutosh Sharma,DC,Batter,India,4,76
+Vipraj Nigam,DC,All-rounder,India,4.4,75
+Madhav Tiwari,DC,Bowler,India,0.65,71
+Ajay Mandal,DC,All-rounder,India,0.3,68
+Dushmantha Chameera,DC,Bowler,Sri Lanka,0.5,75
+Mukesh Kumar,DC,Bowler,India,0.75,74
+Himmat Singh,LSG,Batter,India,0.3,68
+Arshin Kulkarni,LSG,All-rounder,India,0.3,69
+Manimaran Siddharth,LSG,Bowler,India,0.4,70
+Prince Yadav,LSG,Bowler,India,0.3,68
+Akash Singh,LSG,Bowler,India,0.5,71
+Matthew Breetzke,LSG,Batter,South Africa,1,74
+Kumar Kushagra,GT,Wicketkeeper,India,0.5,70
+Anuj Rawat,GT,Wicketkeeper,India,0.5,71
+Nishant Sindhu,GT,All-rounder,India,0.6,72
+Arshad Khan,GT,All-rounder,India,0.5,71
+Gurnoor Singh Brar,GT,Bowler,India,0.3,69
+Manav Suthar,GT,Bowler,India,0.3,69
+Sai Kishore,GT,Bowler,India,2,75
+Jayant Yadav,GT,Bowler,India,1,73
+Harnoor Pannu,PBKS,Batter,India,0.3,69
+Suryansh Shedge,PBKS,All-rounder,India,0.3,68
+Mitchell Owen,PBKS,All-rounder,Australia,2.4,76
+Vyshak Vijaykumar,PBKS,Bowler,India,0.5,72
+Yash Thakur,PBKS,Bowler,India,0.65,72
+Vishnu Vinod,PBKS,Wicketkeeper,India,0.3,68
+Azmatullah Omarzai,PBKS,All-rounder,Afghanistan,2.4,76
+Musheer Khan,PBKS,All-rounder,India,0.3,69
+Pyala Avinash,PBKS,Bowler,India,0.3,68
+Nandre Burger,RR,Bowler,South Africa,0.5,73
+Tushar Deshpande,RR,Bowler,India,0.65,73
+Kwena Maphaka,RR,Bowler,South Africa,1.1,74
+Shubham Dubey,RR,Batter,India,0.6,72
+Lhuan-dre Pretorius,RR,Batter,South Africa,1,75
+Donovan Ferreira,RR,Wicketkeeper,South Africa,0.5,72
+Yudhvir Charak,RR,Bowler,India,0.3,68
+Umran Malik,KKR,Bowler,India,0.75,76
+Vaibhav Arora,KKR,Bowler,India,1.8,74
+Anukul Roy,KKR,All-rounder,India,0.5,70
+Angkrish Raghuvanshi,KKR,Batter,India,0.5,73
+Ramandeep Singh,KKR,All-rounder,India,0.8,72
+Nuwan Thushara,RCB,Bowler,Sri Lanka,4.8,77
+Rasikh Dar,RCB,Bowler,India,0.5,71
+Abhinandan Singh,RCB,Bowler,India,0.3,69
+Swapnil Singh,RCB,All-rounder,India,0.3,69
+Kanishk Chouhan,RCB,Bowler,India,0.3,68
+Vihaan Malhotra,RCB,All-rounder,India,0.3,67
+Vicky Ostwal,RCB,Bowler,India,0.3,69
+Jordan Cox,RCB,Wicketkeeper,England,0.75,73
+Satvik Deswal,RCB,Batter,India,0.3,67
+Mangesh Yadav,RCB,Bowler,India,5.2,76
+Ramakrishna Ghosh,CSK,Bowler,India,0.3,68
+Gurjapneet Singh,CSK,Bowler,India,0.3,69
+Nathan Ellis,CSK,Bowler,Australia,0.75,76
+Shreyas Gopal,CSK,Bowler,India,0.3,71
+Mukesh Choudhary,CSK,Bowler,India,0.3,71
+Akeal Hosein,CSK,Bowler,West Indies,2,75
+Prashant Veer,CSK,Bowler,India,14.2,79
+Kartik Sharma,CSK,Wicketkeeper,India,14.2,79
+Aman Khan,CSK,All-rounder,India,0.4,70
+Zak Foulkes,CSK,Bowler,New Zealand,0.75,72
+Allah Ghafanzar,MI,All-rounder,India,0.3,68
+Ashwani Kumar,MI,Bowler,India,0.4,72
+Raghu Sharma,MI,Bowler,India,0.3,67
+Raj Angad Bawa,MI,All-rounder,India,0.3,68
+Mayank Markande,MI,Bowler,India,0.5,72
+Danish Malewar,MI,Batter,India,0.3,67
+Mohammed Izhar,MI,Bowler,India,0.3,67
+Atharva Ankolekar,MI,All-rounder,India,0.3,68
+Mayank Rawat,MI,Batter,India,0.3,66
+Tejasvi Singh,KKR,Batter,India,3,73
+Kartik Tyagi,KKR,Bowler,India,0.3,71
+Prashant Solanki,KKR,Bowler,India,0.3,70
+Tim Seifert,KKR,Wicketkeeper,New Zealand,1.5,74
+Sarthak Ranjan,KKR,Batter,India,0.3,66
+Daksh Kamra,KKR,Bowler,India,0.3,67
+Auqib Nabi Dar,DC,Bowler,India,8.4,77
+Sahil Parakh,DC,Batter,India,0.3,66
+Shivang Kumar,SRH,Bowler,India,0.3,67
+Salil Arora,SRH,Batter,India,1.5,71
+Sakib Hussain,SRH,Bowler,India,0.3,68
+Onkar Tarmale,SRH,Bowler,India,0.3,67
+Amit Kumar,SRH,Bowler,India,0.3,67
+Praful Hinge,SRH,Bowler,India,0.3,67
+Krains Fuletra,SRH,Batter,India,0.3,66
+R Smaran,SRH,Batter,India,0.3,67
+Eshan Malinga,SRH,Bowler,Sri Lanka,0.3,70
+Zeeshan Ansari,SRH,Bowler,India,0.3,67
+Jaydev Unadkat,SRH,Bowler,India,0.5,73
+Ashok Sharma,GT,Bowler,India,0.9,71
+Prithvi Raj,GT,Bowler,India,0.3,67
+Luke Wood,GT,Bowler,England,0.75,75
+Mukul Choudhary,LSG,Bowler,India,2.6,73
+Naman Tiwari,LSG,Bowler,India,1,71
+Akshat Raghuwanshi,LSG,All-rounder,India,2.2,72
+Sushant Mishra,RR,Bowler,India,0.9,71
+Yash Raj Punja,RR,Bowler,India,0.3,67
+Vignesh Puthur,RR,Bowler,India,0.3,69
+Ravi Singh,RR,Bowler,India,0.95,71
+Aman Rao,RR,Batter,India,0.3,66
+Brijesh Sharma,RR,Bowler,India,0.3,67
